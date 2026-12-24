@@ -34,7 +34,7 @@ services:
     restart: unless-stopped
 
   wordpress:
-    image: wordpress:6.9.0-apache@sha256:df465eeb57159be7e45b8c84459dbda72a978ee25990c96924b07afffce1ecbf
+    image: wordpress:7.2.0-apache@sha256:02ef7e6591ddaf2d34d17412c4b2119a49097a125739e59ff4cac4c7866e47e8
     container_name: "wordpress"
     hostname: ${WORDPRESS_HOSTNAME}
     volumes:
